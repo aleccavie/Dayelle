@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dayelle. - Susu Protein</title>
+
+    <!-- Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            <img src="assets/Group 44.png" alt="Dayelle">
+        </a>
+
+        <nav class="nav-menu">
+
+            <a href="#home" class="nav-link active">
+                Beranda
+            </a>
+
+            <a href="#flavors" class="nav-link">
+                Pilihan Rasa
+            </a>
+
+            <a href="#benefits" class="nav-link">
+                Manfaat
+            </a>
+
+            <a href="#about" class="nav-link">
+                Tentang Kami
+            </a>
+
+        </nav>
+
+        <div class="nav-icons">
+
+            <button id="themeButton" class="icon-button">
+                ☼
+            </button>
+
+            <button id="cartButton" class="cart-button">
+                🛒
+                <span id="cartCount">0</span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+
+        <!-- ================= HERO ================= -->
+
+        <section id="home" class="hero">
+
+            <!-- BAGIAN KIRI -->
+
+            <div class="hero-content">
+
+                <div class="small-label">
+                    ✦ Teman baik untuk harimu
+                </div>
+
+                <h1>
+                    Mulai hari<br>
+                    dengan<br>
+                    <span>bahagia.</span>
+                </h1>
+
+                <p>
+                    Dayelle adalah susu protein dengan rasa yang lezat
+                    dan menyenangkan untuk menemani aktivitasmu setiap hari.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#flavors" class="button button-primary">
+                        Lihat Pilihan Rasa
+                    </a>
+
+                    <a href="#benefits" class="button button-secondary">
+                        Kenapa Dayelle?
+                    </a>
+
+                </div>
+
+
+                <!-- STATISTIK -->
+
+                <div class="stats">
+
+                    <div class="stat">
+                        <strong>20g</strong>
+                        <span>Protein</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>120</strong>
+                        <span>Kalori</span>
+                    </div>
+
+                    <div class="stat">
+                        <strong>4+</strong>
+                        <span>Pilihan Rasa</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BAGIAN KANAN -->
+
+            <div class="hero-product">
+
+                <div class="yellow-circle"></div>
+
+                <!--
+                    INI BOTOL UNTUK HALAMAN AWAL.
+                    JANGAN DIGANTI.
+                    Gunakan strawberry.png yang kamu punya.
+                -->
+
+                <img
+                    src="assets/stroberi.png"
+                    alt="Dayelle Strawberry"
+                    class="hero-bottle"
+                >
+
+                <div class="hero-bubble">
+                    ♥ Pilihan sehat yang tetap enak
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PILIHAN RASA ================= -->
+
+        <section id="flavors" class="section flavors-section">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    PILIHAN RASA
+                </span>
+
+                <h2>
+                    Temukan rasa<br>
+                    <span>favoritmu.</span>
+                </h2>
+
+                <p>
+                    Pilih rasa yang paling cocok dengan suasana hati
+                    dan aktivitasmu hari ini.
+                </p>
+
+            </div>
+
+
+            <div class="flavor-grid">
+
+
+                <!-- STRAWBERRY -->
+
+                <div class="flavor-card strawberry-card">
+
+                    <div class="flavor-picture">
+
+                        <img
+                            src="assets/stroberi.png"
+                            alt="Dayelle Strawberry"
+                        >
+
+                    </div>
+
+                    <div class="flavor-info">
+
+                        <span class="flavor-tag">
+                            FAVORIT
+                        </span>
+
+                        <h3>Stroberi</h3>
+
+                        <p>
+                            Segar, manis, dan fruity.
+                        </p>
+
+                        <div class="flavor-bottom">
+
+                            <strong>
+                                Rp19.000
+                            </strong>
+
+                            <button
+                                class="add-button"
+                                data-name="Stroberi"
+                                data-price="19000"
+                            >
+                                +
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- VANILLA -->
+
+                <div class="flavor-card vanilla-card">
+
+                    <div class="flavor-picture">
+
+                        <img
+                            src="assets/vanilla.png"
+                            alt="Dayelle Vanilla"
+                        >
+
+                    </div>
+
+                    <div class="flavor-info">
+
+                        <span class="flavor-tag">
+                            SMOOTH
+                        </span>
+
+                        <h3>Vanila</h3>
+
+                        <p>
+                            Lembut dengan rasa creamy.
+                        </p>
+
+                        <div class="flavor-bottom">
+
+                            <strong>
+                                Rp18.000
+                            </strong>
+
+                            <button
+                                class="add-button"
+                                data-name="Vanila"
+                                data-price="18000"
+                            >
+                                +
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CHOCOLATE -->
+
+                <div class="flavor-card chocolate-card">
+
+                    <div class="flavor-picture">
+
+                        <img
+                            src="assets/cokelat.png"
+                            alt="Dayelle Chocolate"
+                        >
+
+                    </div>
+
+                    <div class="flavor-info">
+
+                        <span class="flavor-tag">
+                            RICH
+                        </span>
+
+                        <h3>Cokelat</h3>
+
+                        <p>
+                            Rasa cokelat yang nikmat.
+                        </p>
+
+                        <div class="flavor-bottom">
+
+                            <strong>
+                                Rp19.000
+                            </strong>
+
+                            <button
+                                class="add-button"
+                                data-name="Cokelat"
+                                data-price="19000"
+                            >
+                                +
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MATCHA -->
+
+                <div class="flavor-card matcha-card">
+
+                    <div class="flavor-picture">
+
+                        <img
+                            src="assets/matchatol.png"
+                            alt="Dayelle Matcha"
+                        >
+
+                    </div>
+
+                    <div class="flavor-info">
+
+                        <span class="flavor-tag">
+                            FRESH
+                        </span>
+
+                        <h3>Matcha</h3>
+
+                        <p>
+                            Fresh, ringan, dan earthy.
+                        </p>
+
+                        <div class="flavor-bottom">
+
+                            <strong>
+                                Rp21.000
+                            </strong>
+
+                            <button
+                                class="add-button"
+                                data-name="Matcha"
+                                data-price="21000"
+                            >
+                                +
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= MANFAAT ================= -->
+
+        <section id="benefits" class="section benefits-section">
+
+            <div class="section-heading center">
+
+                <span class="section-label">
+                    KENAPA DAYELLE?
+                </span>
+
+                <h2>
+                    Baik untuk tubuh,<br>
+                    <span>enak untuk hati.</span>
+                </h2>
+
+            </div>
+
+
+            <div class="benefit-grid">
+
+
+                <div class="benefit-card">
+
+                    <div class="benefit-icon">
+                        20g
+                    </div>
+
+                    <h3>
+                        Tinggi Protein
+                    </h3>
+
+                    <p>
+                        Membantu memenuhi kebutuhan protein
+                        untuk menemani aktivitasmu sehari-hari.
+                    </p>
+
+                </div>
+
+
+                <div class="benefit-card">
+
+                    <div class="benefit-icon">
+                        ♥
+                    </div>
+
+                    <h3>
+                        Rasa Lezat
+                    </h3>
+
+                    <p>
+                        Pilihan rasa yang nikmat dan ringan
+                        untuk diminum kapan saja.
+                    </p>
+
+                </div>
+
+
+                <div class="benefit-card">
+
+                    <div class="benefit-icon">
+                        ✦
+                    </div>
+
+                    <h3>
+                        Praktis
+                    </h3>
+
+                    <p>
+                        Mudah dibawa dan cocok menemani
+                        aktivitasmu di mana saja.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TENTANG KAMI ================= -->
+
+        <section id="about" class="about-section">
+
+            <div class="about-content">
+
+                <span class="section-label">
+                    TENTANG DAYELLE
+                </span>
+
+                <h2>
+                    Perfect day starts<br>
+                    with <span>Dayelle.</span>
+                </h2>
+
+                <p>
+                    Kami percaya bahwa hidup sehat tidak harus
+                    membosankan. Dayelle hadir dengan susu protein
+                    yang praktis, lezat, dan memiliki berbagai
+                    pilihan rasa untuk membuat harimu lebih menyenangkan.
+                </p>
+
+                <a
+                    href="#flavors"
+                    class="button button-white"
+                >
+                    Coba Pilihan Rasa
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= CART ================= -->
+
+    <div id="cartPopup" class="cart-popup">
+
+        <div class="cart-header">
+
+            <h3>
+                Keranjangmu
+            </h3>
+
+            <button id="closeCart">
+                ×
+            </button>
+
+        </div>
+
+
+        <div id="cartItems" class="cart-items">
+
+            <p class="empty-cart">
+                Keranjang masih kosong.
+            </p>
+
+        </div>
+
+
+        <div class="cart-footer">
+
+            <div class="total-row">
+
+                <span>
+                    Total
+                </span>
+
+                <strong id="cartTotal">
+                    Rp0
+                </strong>
+
+            </div>
+
+            <button
+                id="checkoutButton"
+                class="checkout-button"
+            >
+                Checkout
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= TOAST ================= -->
+
+    <div id="toast" class="toast">
+        Produk ditambahkan!
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <img
+            src="assets/g"
+            alt="Dayelle"
+            class="footer-logo"
+        >
+
+        <p>
+            Healthy choice, happy day.
+        </p>
+
+        <small>
+            © 2026 Dayelle. All rights reserved.
+        </small>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
